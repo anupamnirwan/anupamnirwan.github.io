@@ -629,6 +629,63 @@ dialog:has(.viewer){width:min(1240px,96vw);max-height:96dvh}
 @media(max-width:1000px) and (min-width:801px){.head nav{gap:17px}}
 @media(max-width:650px){.sectionHead .filters{flex-wrap:wrap}}
 
+/* A personal short film and a note from Anupam */
+#about{display:block;margin-top:clamp(54px,7vw,98px);padding:clamp(34px,4vw,55px) 0 clamp(40px,5vw,68px)}
+.life-intro .eyebrow{font-size:14px;font-weight:650}
+#about h2{margin:12px 0 clamp(23px,2.45vw,36px);font:400 clamp(44px,4.85vw,72px)/1.06 GallerySans,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.073em}
+#about h2 em{font:italic 1.04em/1.05 var(--serif);color:var(--green);letter-spacing:-.068em;white-space:nowrap}
+.life-grid{display:grid;grid-template-columns:minmax(0,1.26fr) minmax(0,1fr);gap:clamp(25px,4vw,62px);align-items:start}
+.life-film{position:sticky;top:26px}
+.life-player{position:relative;isolation:isolate;overflow:hidden;border-radius:21px;background:#f8ebcb;aspect-ratio:8/5}
+.life-player video,.life-cover{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:contain}
+.life-cover{background:#f8ebcb url(./assets/still-curious.jpg) center/cover;display:flex;justify-content:center;align-items:flex-end;padding:0 0 3.2%}
+.life-cover:focus-visible{outline-offset:-5px;border-radius:inherit}
+.life-pill{display:inline-flex;align-items:center;gap:11px;color:white;background:#174d40;border-radius:99px;font-weight:650;font-size:clamp(13px,1.18vw,16px);padding:.74em 1.28em;line-height:1.2;box-shadow:0 5px 16px #4b31171c;transition:background .24s,transform .24s}
+.life-pill small{font-variant-numeric:tabular-nums;font-size:.82em;color:#d6e7d9;font-weight:500}
+.life-cover:hover .life-pill{background:#0e3930;transform:translateY(-2px)}
+.life-scenes{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(7px,1.02vw,14px);margin:19px 0 0}
+.life-scenes button{display:grid;justify-items:center;gap:9px;letter-spacing:-.02em;font-size:clamp(12px,1vw,14px);font-weight:520;line-height:1.2;align-content:start;color:#536159;border-radius:8px;padding:0 0 5px}
+.life-scenes button span{width:100%;aspect-ratio:1.515;display:block;border-radius:10px;background:#efeddf url(./assets/still-curious-scenes.jpg) 0 0/500% 100% no-repeat;transition:transform .28s,box-shadow .28s}
+.life-scenes button:nth-child(2) span{background-position-x:25%}
+.life-scenes button:nth-child(3) span{background-position-x:50%}
+.life-scenes button:nth-child(4) span{background-position-x:75%}
+.life-scenes button:nth-child(5) span{background-position-x:100%}
+.life-scenes button:is(:hover,:focus-visible,[aria-current=true]){color:var(--green)}
+.life-scenes button:hover span{transform:translateY(-3px)}
+.life-scenes button[aria-current=true] span{box-shadow:0 0 0 2px white,0 0 0 4px var(--green)}
+.life-download{display:inline-block;margin-top:14px;color:var(--green);text-decoration:underline;text-underline-offset:4px}
+#about .life-letter p{font-size:clamp(16px,1.32vw,18px);line-height:1.53;letter-spacing:-.018em;color:#36433e;margin-bottom:1em;max-width:57ch;text-wrap:pretty}
+#about .life-letter button{display:inline;vertical-align:baseline;line-height:inherit;text-align:left;letter-spacing:inherit;color:var(--green);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:#7bada0;font-weight:580}
+#about .life-letter button:hover{text-decoration-color:currentColor}
+#about .life-letter .life-sign{font:italic clamp(21px,1.77vw,26px)/1.22 var(--serif);letter-spacing:-.052em;color:var(--green);margin:1em 0 .96em;text-wrap:balance}
+#about .aboutLinks{font-weight:620;gap:21px}
+#about .aboutLinks a:hover{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:1120px){.life-grid{grid-template-columns:1.1fr 1fr;gap:3.5vw}}
+@media(max-width:960px){.life-grid{display:block;max-width:720px;margin:auto}.life-intro{max-width:720px;margin:auto}.life-film{position:relative;top:auto;margin-bottom:28px}#about .life-letter p{font-size:18px;max-width:64ch}.life-scenes button{font-size:14px}.life-pill{font-size:16px}}
+@media(max-width:800px){.head nav{display:flex;margin-left:auto;font-size:14px;white-space:nowrap}.head nav>*:not([href="#about"]){display:none}.head nav a{padding:10px 3px}.head{gap:18px}}
+@media(max-width:600px){
+ .head{gap:10px}.head nav{font-size:13px}.head .wordmark{white-space:nowrap}
+ #about{margin-top:38px;padding:33px 0 40px}.life-intro .eyebrow{font-size:13px}
+ #about h2{font-size:clamp(32px,9.5vw,49px);margin:12px 0 23px}
+ .life-player{border-radius:15px}.life-scenes{gap:7px;margin-top:14px}
+ .life-scenes button span{border-radius:6px}.life-scenes button{font-size:clamp(10.5px,2.88vw,13px);gap:8px}
+ .life-scenes button[aria-current=true] span{box-shadow:0 0 0 1.5px white,0 0 0 3px var(--green)}
+ #about .life-letter p{font-size:16.5px;line-height:1.57}#about .life-letter .life-sign{font-size:23px}.life-film{margin-bottom:23px}
+ .life-pill{gap:8px;font-size:13px;padding:.66em 1.12em}.life-pill svg{width:10px}.life-cover{padding-bottom:2.2%}
+}
+@media(max-width:430px){.head .contact{gap:4px;padding:8px 11px}.head .contact svg{display:none}.head{gap:9px}.head nav a{padding-inline:0}}
+@media(max-width:360px){.head .wordmark{font-size:15px;gap:4px}.head .wordmark svg{width:26px}.head .contact,.head nav{font-size:12px}.head .contact{padding:7px 9px}.head{gap:5px}.life-pill{font-size:12px}}
+@media(max-height:610px){.life-film{position:relative;top:auto}}
+@media(prefers-reduced-motion:reduce){.life-scenes button:hover span,.life-cover:hover .life-pill{transform:none}}
+.life-tools{display:flex;align-items:center;gap:7px;color:#214e43;margin:6px 0 -8px;font-size:13px;font-weight:600;font-variant-numeric:tabular-nums}
+.life-tools button{width:40px;height:40px;flex-shrink:0;display:grid;place-items:center;border-radius:50%}
+.life-tools button:hover{background:#e9f2eb}
+.life-tools svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.life-tools input{min-width:0;flex:1;width:100%;margin:0 4px;height:34px;accent-color:var(--green);cursor:pointer}
+.life-toggle.playing .life-resume,.life-toggle:not(.playing) .life-pause,.life-audio.silent .life-sound,.life-audio:not(.silent) .life-quiet{display:none}
+.life-player video:fullscreen{background:black}
+@media(max-width:600px){.life-tools{gap:2px;font-size:12px}.life-tools button{width:37px}.life-tools svg{width:18px;height:18px}}
+
 </style></head>
 <body>
 <svg class="sprites" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -647,7 +704,7 @@ dialog:has(.viewer){width:min(1240px,96vw);max-height:96dvh}
 </defs></svg>
 <header class="head bound" id="top"><a class="wordmark" href="#top">
 <svg width="39" height="36" viewBox="0 0 44 40" aria-hidden="true"><path fill="none" stroke="#174d44" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round" d="M4 32C8 22 13 13 18 6c-1 9-1 21 2 26M5 25l20-5-3 11C33 13 34 15 32 24c-2 9 1 10 8 3"/><circle cx="39" cy="16" r="3" fill="#ee845a"/></svg>Anupam Nirwan</a>
-<nav aria-label="Main"><a href="#work">Work</a><button id="webNav">Websites</button><button id="engNav">Engineering</button><a href="#about">About</a></nav>
+<nav aria-label="Main"><a href="#work">Work</a><button id="webNav">Websites</button><button id="engNav">Engineering</button><a href="#about">My story</a></nav>
 <a class="contact" href="https://www.linkedin.com/in/anupam-nirwan/" target="_blank" rel="noopener">Let’s talk <svg class="i"><use href="#arr"/></svg></a></header>
 <main class="bound">
 <section id="intro">
@@ -677,7 +734,54 @@ dialog:has(.viewer){width:min(1240px,96vw);max-height:96dvh}
 <button class="project" data-category="eng" data-open="signin"><span class="thumb v-signin"><span class="artwork" data-cover="signin"></span><span class="tag">Sign-in</span></span><span class="capline"><strong>Amartha · Phone sign-in</strong><svg class="i"><use href="#arr"/></svg></span><span class="note">Follow a code through Keycloak and Redis</span></button>
 <button class="project" data-category="eng" data-open="rollback"><span class="thumb art-rollback"><span class="artwork" id="rollCover"></span><span class="tag">Go &amp; Keycloak</span></span><span class="capline"><strong>Amartha · Account recovery</strong><svg class="i"><use href="#arr"/></svg></span><span class="note">Undo a failed signup before trying again</span></button></div>
 </section>
-<section id="about"><div><small class="eyebrow">A little background</small><h2>About me<span>.</span></h2></div><div><p>At magicpin I led a team of six engineers and owned the consumer website. We shipped the first web version of magicOrder in under two weeks.</p><p>At Filo I worked on live classes, payments and a Go API gateway. At Amartha I built sign-in and onboarding workflows, and migrated phone numbers for two million users.</p><div class="aboutLinks"><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/anupam-nirwan/">LinkedIn ↗</a><a href="https://github.com/anupamnirwan" target="_blank" rel="noopener">GitHub ↗</a></div></div></section>
+<section id="about" aria-labelledby="life-heading">
+  <header class="life-intro">
+    <span class="eyebrow status"><svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19"><path d="M12 1v22M1 12h22M4 4l16 16M4 20 20 4" stroke="#cc6635" stroke-width="2.6" stroke-linecap="round"/></svg>About me</span>
+    <h2 id="life-heading">It started in <em>Class 4.</em></h2>
+  </header>
+  <div class="life-grid">
+    <figure class="life-film" aria-label="Still curious, a 25-second animated film">
+      <div class="life-player">
+        <video id="life-video" playsinline controls preload="none" width="1152" height="720" poster="./assets/still-curious.jpg" src="./assets/still-curious.mp4" aria-label="Still curious — my story in 25 seconds" aria-describedby="life-transcript"></video>
+        <button class="life-cover" type="button" hidden aria-label="Play my story, 25 seconds with music">
+          <span class="life-pill"><svg width="13" height="15" viewBox="0 0 14 16" aria-hidden="true"><path d="M1 2q0-2 2-1L13 7q1.5 1 0 2L3 15q-2 1-2-1Z" fill="currentColor"/></svg><span>Play my story</span><small>0:25</small></span>
+        </button>
+      </div>
+      <div class="life-tools" role="group" aria-label="Film controls" hidden>
+ <button type="button" class="life-toggle" aria-label="Pause film">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path class="life-pause" d="M8 5v14M16 5v14" stroke-width="3.6"/><path class="life-resume" d="M6 4 19 12 6 20Z" fill="currentColor"/></svg>
+ </button>
+ <time aria-hidden="true">0:00</time>
+ <input aria-label="Film position" type="range" min="0" max="25" step="0.1" value="0">
+ <time aria-hidden="true">0:25</time>
+ <button type="button" class="life-audio" aria-label="Mute film">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-5v16l-5-5H3Z"/><path class="life-sound" d="M16 8q3 4 0 8M19 5q5 7 0 14"/><path class="life-quiet" d="m16 9 6 6m0-6-6 6"/></svg>
+ </button>
+ <button type="button" class="life-expand" aria-label="Watch in full screen">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/></svg>
+ </button>
+</div>
+
+      <div class="life-scenes" role="group" aria-label="Play a chapter" hidden>
+        <button type="button" data-second="0" aria-label="Play Class 4 from the start"><span></span>Class 4</button>
+        <button type="button" data-second="5" aria-label="Play Hardware from 5 seconds"><span></span>Hardware</button>
+        <button type="button" data-second="10" aria-label="Play Classroom from 10 seconds"><span></span>Classroom</button>
+        <button type="button" data-second="15" aria-label="Play Wedding from 15 seconds"><span></span>Wedding</button>
+        <button type="button" data-second="20" aria-label="Play Today from 20 seconds"><span></span>Today</button>
+      </div>
+      <figcaption id="life-transcript" class="sr">Soft music and keyboard taps. A pixel heart appears on an old monitor. I started coding in Class 4. I wanted to know what was inside. The computer comes apart, revealing its boards and fan. Years later, my code helped students meet their tutors. Lines connect a virtual blackboard to laptops and phones. I even coded our wedding invitation. A card with our names slips out of an envelope. The heart reappears on a laptop beside a camera and a cup of coffee. Same curious kid. Slightly more expensive toys.</figcaption>
+      <a class="life-download" href="./assets/still-curious.mp4" target="_blank" rel="noopener" hidden>Open the film directly ↗</a>
+    </figure>
+    <div class="life-letter">
+      <p>When I started coding, I had no idea what a software engineer did. I just loved that I could type a few lines, press a key and make something happen on a screen.</p>
+      <p>I was just as curious about the hardware. I still am. The other day I wanted to know how much water was in our tank. Before long, I was pricing ultrasonic sensors and figuring out how to get the reading on my phone.</p>
+      <p>These days, the part I love most is what happens at the other end of the screen. At Filo, I worked on <button data-open="filo-details">live classes</button> where a tutor could hand a student the pen and watch them work through a problem on the same whiteboard.</p>
+      <p>I’ve worked on software used by millions of people. One of my favourite things I’ve ever built, though, was <button data-open="wed">our wedding invitation</button>. There was something special about seeing Himanshi’s name next to mine on a page I’d made.</p>
+      <p class="life-sign">Same curious kid. Slightly more expensive toys.</p>
+      <div class="aboutLinks"><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/anupam-nirwan/">LinkedIn ↗</a><a href="https://github.com/anupamnirwan" target="_blank" rel="noopener">GitHub ↗</a></div>
+    </div>
+  </div>
+</section>
 </main>
 <footer><div class="bound closer"><div><h2>What are you building?</h2></div><a class="solid" href="https://www.linkedin.com/in/anupam-nirwan/" target="_blank" rel="noopener">Get in touch <svg class="i"><use href="#arr"/></svg></a></div></footer>
 <dialog id="panel" aria-labelledby="dialogTitle"><div class="dialogHead"><button aria-label="Back to projects" class="circle" id="return"><svg class="i"><use href="#back"/></svg></button><div><small id="dialogKind"></small><h3 id="dialogTitle"></h3></div><div class="devices" id="deviceTabs" role="group" aria-label="Preview size" hidden><button data-size="wide" aria-label="Desktop view" title="Desktop view"><svg viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M12 17v3m-5 0h10"/></svg><span>Desktop</span></button><button data-size="phone" aria-label="Phone view" title="Phone view"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10 19h4"/></svg><span>Phone</span></button></div><a class="ext" id="liveLink" target="_blank" rel="noopener">Open site <svg class="i"><use href="#arr"/></svg></a><button aria-label="Close" class="circle" id="closePanel" autofocus><svg class="i"><use href="#close"/></svg></button></div><div id="bodyPanel"></div></dialog>
@@ -1462,5 +1566,98 @@ function openFromLink(){
 }
 window.addEventListener('hashchange',openFromLink)
 openFromLink()
+
+;(() => {
+ const root=document.querySelector('.life-film')
+ const film=root.querySelector('video')
+ const cover=root.querySelector('.life-cover')
+ const scenes=root.querySelector('.life-scenes')
+ const buttons=Array.from(scenes.querySelectorAll('[data-second]'))
+ const download=root.querySelector('.life-download')
+ const bar=root.querySelector('.life-tools')
+ const slider=bar.querySelector('input')
+ const clock=bar.querySelector('time')
+ const toggle=bar.querySelector('.life-toggle')
+ const volume=bar.querySelector('.life-audio')
+ const expand=bar.querySelector('.life-expand')
+ function fallback(){
+  download.hidden=false
+  scenes.hidden=cover.hidden=bar.hidden=true
+  film.controls=true
+ }
+ if(!film.canPlayType('video/mp4') || film.error){fallback();return}
+ cover.hidden=false
+ scenes.hidden=false
+ film.controls=false
+ expand.hidden=!(document.fullscreenEnabled && film.requestFullscreen || film.webkitEnterFullscreen)
+ let requested=null,dragging=false
+ function paint(){
+  const t=film.currentTime
+  const part=Math.min(4,Math.floor(t/5))
+  buttons.forEach((item,i)=>{
+   if(i===part && cover.hidden) item.setAttribute('aria-current','true')
+   else item.removeAttribute('aria-current')
+  })
+  clock.textContent='0:'+String(Math.floor(t)).padStart(2,'0')
+  if(!dragging) slider.value=t
+  slider.setAttribute('aria-valuetext',Math.round(t)+' seconds of 25')
+  toggle.classList.toggle('playing',!film.paused)
+  toggle.setAttribute('aria-label',film.paused?'Resume film':'Pause film')
+  volume.classList.toggle('silent',film.muted)
+  volume.setAttribute('aria-label',film.muted?'Unmute film':'Mute film')
+ }
+ function reset(){
+  const focusBack=bar.contains(document.activeElement)
+  film.controls=false
+  cover.hidden=false
+  bar.hidden=true
+  if(focusBack)cover.focus({preventScroll:true})
+  paint()
+ }
+ function seek(){
+  if(requested!==null && film.readyState>=1){
+   film.currentTime=requested
+   requested=null
+  }
+ }
+ function play(){
+  const started=film.play()
+  if(started)started.catch(err=>{if(err.name!=='AbortError')fallback()})
+ }
+ function start(pos,focusPlayer){
+  requested=pos
+  cover.hidden=true
+  bar.hidden=false
+  seek()
+  play()
+  if(focusPlayer)toggle.focus({preventScroll:true})
+  paint()
+ }
+ cover.addEventListener('click',()=>start(0,true))
+ buttons.forEach(item=>item.addEventListener('click',()=>start(Number(item.dataset.second),false)))
+ function pausePlay(){if(film.paused)play();else film.pause()}
+ toggle.addEventListener('click',pausePlay)
+ film.addEventListener('click',()=>{if(!film.controls && cover.hidden)pausePlay()})
+ slider.addEventListener('input',()=>{dragging=true;requested=Number(slider.value);seek()})
+ slider.addEventListener('change',()=>{dragging=false;paint()})
+ volume.addEventListener('click',()=>{film.muted=!film.muted;paint()})
+ function exitWide(){film.controls=false;if(film.ended)reset()}
+ expand.addEventListener('click',async()=>{
+  film.controls=true
+  try{
+   if(document.fullscreenEnabled&&film.requestFullscreen)await film.requestFullscreen()
+   else film.webkitEnterFullscreen()
+  }catch{exitWide();download.hidden=false}
+ })
+ document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement)exitWide()})
+ film.addEventListener('webkitendfullscreen',exitWide)
+ film.addEventListener('loadedmetadata',seek)
+ for(const key of ['pause','play','timeupdate','seeked','volumechange'])film.addEventListener(key,paint)
+ film.addEventListener('ended',()=>{if(!document.fullscreenElement&&!film.webkitDisplayingFullscreen)reset()})
+ film.addEventListener('error',fallback)
+ document.addEventListener('viewerchange',()=>{if(document.querySelector('#panel').open)film.pause()})
+ document.addEventListener('visibilitychange',()=>{if(document.hidden && !document.pictureInPictureElement)film.pause()})
+})()
+
 
 </script></body></html>
