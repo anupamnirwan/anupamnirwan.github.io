@@ -24,9 +24,9 @@ nav{gap:clamp(18px,3.3vw,54px);font-size:.94em}
 .tag{display:flex;align-items:center;gap:12px;font-size:clamp(12px,1.05vw,17px)}
 .tag:before{content:'';width:.74em;height:.74em;background:var(--red)}
 .hero{display:grid;grid-template-columns:45% 55%;min-height:clamp(535px,78svh,850px);align-content:center;align-items:center;position:relative;padding:3vh 0}
-h1{font-size:calc(10.28 * var(--unit));line-height:.89;letter-spacing:-.055em;margin:.17em 0 0 -.048em}
+h1{font-size:calc(10.28 * var(--unit));line-height:.9;letter-spacing:-.046em;margin:.17em 0 0 -.048em}
 h1:after{content:'';display:inline-block;width:.144em;height:.144em;background:var(--red);margin-left:.065em}
-.intro,.lead{font-size:1.16em;max-width:34ch;letter-spacing:-.032em;margin:1.55em 0}
+.intro,.lead{font-size:1.16em;max-width:34ch;letter-spacing:-.032em;margin:1.55em 0;text-wrap:pretty}
 .link{display:inline-flex;align-items:center;gap:.85em;font-weight:500;padding-bottom:.21em;border-bottom:1.5px solid}
 .link span{transition:transform .3s}
 .link:hover span{transform:translateY(4px)}
@@ -41,7 +41,7 @@ section.case{padding:clamp(58px,7vw,114px) 0;border-bottom:1px solid var(--line)
 .kicker{margin-bottom:clamp(30px,4vw,64px)}
 .kicker span:last-child{color:var(--mute)}
 h2{font-size:clamp(48px,6.3vw,106px);line-height:.99;letter-spacing:-.055em;font-weight:600}
-.serif,em{font-family:"Times New Roman",serif;font-weight:400;letter-spacing:-.052em}
+.serif,em{font-family:"Times New Roman",serif;font-weight:400;letter-spacing:-.044em}
 h2.serif{font-size:calc(10 * var(--unit));line-height:.84}
 em{font-style:italic}
 #dots{margin:-1vw 0 0;width:100%}
@@ -87,22 +87,22 @@ dialog{width:min(96vw,1500px);height:93dvh;background:var(--bg);padding:0;border
 dialog{overflow:hidden}dialog iframe{display:block}dialog.phone .tools{font-size:14px;gap:9px;padding:0 12px;flex-wrap:nowrap;white-space:nowrap}dialog.phone{width:min(390px,98vw);height:min(906px,96dvh)}dialog::backdrop{background:#141412a8}
 dialog .tools{height:62px;padding:0 18px;gap:15px;border-bottom:1px solid var(--line)}dialog a{margin-left:auto}
 dialog iframe{height:calc(100% - 62px);width:100%;border:0}
-body:has(dialog[open]){overflow:hidden}
+body:has(dialog[open]){overflow:hidden}body:has(dialog[open]) #trail{display:none}
 #trail{position:fixed;width:100%;height:100%;inset:0;pointer-events:none;z-index:5;overflow:visible}
 @media(max-width:900px){.hero{min-height:465px}.intro{font-size:1em}.tools{gap:12px;flex-wrap:wrap}.runner{flex-wrap:wrap}.index{font-size:15px}}
 @media(max-width:720px){
-:root{--w:89vw}header{height:64px}.brand{font-size:17px;gap:.58em}nav{font-size:14px;gap:14px}nav a:nth-child(-n+2){display:none}
+:root{--w:89%}header{height:64px}.brand{font-size:17px;gap:.58em}nav{font-size:14px;gap:14px}nav a:nth-child(-n+2){display:none}
 .hero,.explain{display:flex;flex-direction:column;align-items:stretch}
 .hero{padding:30px 0 35px;min-height:0}.hero>div{display:contents}.tag{font-size:11px}
 h1{font-size:min(21vw,108px);margin-top:.19em}
-#keyboard{order:1;width:min(108%,485px);margin:-1vw 0 0;align-self:center}
+#keyboard{order:1;width:min(107%,485px);margin:-1vw 0 0;align-self:center}
 #keyboard small{font-size:9px}
 .intro{order:2;margin:1.2em 0 1.4em;font-size:18px;max-width:40ch}
 .hero .link{order:3;align-self:flex-start;font-size:17px}.index>span{display:none}.index{gap:8px}
 .index a{font-size:clamp(14px,4.1vw,19px);gap:.34em}.index b{font-size:10px}
 .kicker{font-size:10px;letter-spacing:.05em;gap:10px}.kicker span:last-child{text-align:right}
 h2.serif{font-size:min(19vw,95px)}h2 br{display:none}h2 br:after{content:''}
-#dots{width:108%;margin:5vw -4% 3vw;aspect-ratio:2.65}
+#dots{width:107%;margin:5vw -3.5% 3vw;aspect-ratio:2.65}
 .migration{padding-bottom:2.2em}.migration p{font-size:17px}.explain{gap:26px}.lead{font-size:17px;margin:1.1em 0}
 .tools .mono{font-size:10px}.chips button{font-size:13px;padding:.58em .86em}
 #diagram{margin:.7em 0}.runner{gap:18px}.runner p{min-height:4.2em}.runner .tools{width:100%}
@@ -110,7 +110,7 @@ h2.serif{font-size:min(19vw,95px)}h2 br{display:none}h2 br:after{content:''}
 .sites{grid-template-columns:1fr;gap:30px}#about p{font-size:18px}footer{font-size:14px}
 dialog .tools{font-size:13px;padding:0 10px;flex-wrap:nowrap;gap:8px}
 dialog .tools a,dialog .tools button{white-space:nowrap}
-body{overflow-x:clip}
+html{overflow-x:clip}
 .index{display:grid;grid-template-columns:1fr 1fr;row-gap:1.3em}
 .index a{font-size:17px}
 .runner .tools{justify-content:flex-start}
@@ -129,7 +129,7 @@ nav a:nth-child(2){display:block}
 <section class="hero" aria-label="Introduction">
 <div><div class="tag">Senior backend engineer</div>
 <h1>Anupam<br>Nirwan</h1>
-<p class="intro">I build sign-in systems, live classrooms and ordering tools. Since 2017, I’ve worked on platforms with a combined reach of 15M+ users.</p>
+<p class="intro">I’ve built sign-in systems, live classrooms and ordering tools for platforms with a combined reach of 15M+&nbsp;users.</p>
 <a class="link" href="#work">Explore my work <span>↓</span></a></div>
 <button id="keyboard" aria-label="Press Enter to follow a sign-in request"><canvas width="1280" height="1160" id="keys"></canvas><small class="mono">Press Enter ↵</small></button>
 </section>
@@ -160,7 +160,7 @@ nav a:nth-child(2){display:block}
 </section>
 <section class="case" id="about"><div class="explain"><h2>Why I<br> <em>build.</em></h2><div>
 <p>I started coding in fourth grade. What fascinated me just as much was the hardware. When I pressed a key, how did that little movement turn into a letter on the screen?</p>
-<p>I still ask a version of that question. What happens between a tutor clicking a button and a student being able to draw on the other side of a call?</p>
+<p>I’ve been building software professionally since 2017, and I still ask a version of that question. What happens between a tutor clicking a button and a student being able to draw on the other side of a call?</p>
 <p>One of my favourite things I’ve made was for an audience I knew by name. When Himanshi and I got married, I built our <a class="link" href="../#wed">wedding invitation</a>.</p>
 <a class="link" href="https://www.linkedin.com/in/anupam-nirwan/">Get in touch ↗</a></div></div></section>
 </main>
